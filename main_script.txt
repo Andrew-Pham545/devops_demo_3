@@ -1,1 +1,3 @@
 this is a script
+
+feature: 1
